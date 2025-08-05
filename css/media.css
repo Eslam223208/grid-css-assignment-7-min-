@@ -1,0 +1,1 @@
+@media only screen and (min-width:992px){.parent{-ms-grid-columns:1fr 1fr 1fr 25%;grid-template-columns:1fr 1fr 1fr 25%;-ms-grid-rows:1fr 1fr 1fr .5fr;grid-template-rows:1fr 1fr 1fr .5fr;grid-template-areas:'iphone iphone learn learn' 'keyboard imac imac icloud' 'games b-choice b-choice icloud' 'twitter popular vision vision'}}
